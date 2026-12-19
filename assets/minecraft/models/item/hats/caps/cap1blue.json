@@ -1,9 +1,9 @@
 {
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "block/blue_wool",
+		"0": "item/hats/wool/blue_wool",
 		"1": "item/hats/beret1_stitch",
-		"particle": "block/blue_wool"
+		"particle": "item/hats/wool/blue_wool"
 	},
 	"elements": [
 		{
